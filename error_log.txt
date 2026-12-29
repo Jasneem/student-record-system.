@@ -1,0 +1,2 @@
+Invalid marks for subject 1 | ValueError: could not convert string to float: 'abc'
+Invalid marks for subject 1 | ValueError: could not convert string to float: 'abc'
